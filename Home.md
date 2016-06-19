@@ -6,7 +6,7 @@ Welcome to the Wuest Utilities wiki! This mod provides a number of different way
 
 Mod requires Forge to be installed.
 
-Official builds of this mod can be found on Curse Forger [here](http://minecraft.curseforge.com/projects/wuestutilities/files)
+Official builds of this mod can be found on Curse Forge [here](http://minecraft.curseforge.com/projects/wuestutilities/files)
 
 The mod has the following blocks and items and other functionality:
 
