@@ -10,10 +10,10 @@ Official builds of this mod can be found on Curse Forge [here](http://minecraft.
 
 The mod has the following blocks and items and other functionality:
 
-# [[Items|Items]
+# [[Items|Items]]
 Items added by this mod can be found under this collection of pages.
 
-# [[Blocks|Blocks]
+# [[Blocks|Blocks]]
 Blocks added by this mod can be found here.
 
 # [[New Recipes|New Recipes]]
