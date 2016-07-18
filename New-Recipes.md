@@ -25,4 +25,4 @@
     3. Bottom Row    
         7. 1 Bone
         8. 1 Leather Leggings (no durability loss)
-        9. 1 emerald
+        9. 1 Emerald
