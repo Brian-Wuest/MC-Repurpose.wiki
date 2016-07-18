@@ -13,3 +13,16 @@
 8. Added recipe for Glowstone Dust.
 9. Added Recipe for Slime Ball (1.9.4+)
 10. If Copper, Tin or Aluminum ingots have been registered in the OreDictionary, a recipe for Shears and Buckets will be registered for those ingots.
+11. Added a recipe for Village eggs. You will need the following:
+    1. Top Row    
+        1. 1 String
+        2. 1 Zombie Head
+        3. 1 Potion of Weakness (any duration)
+    2. Middle Row    
+        1. 1 Rotten Flesh
+        2. 1 Leather Chestplate (no durability loss)
+        3. 1 Golden Apple
+    3. Bottom Row    
+        7. 1 Bone
+        8. 1 Leather Leggings (no durability loss)
+        9. 1 emerald
