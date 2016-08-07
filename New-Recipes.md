@@ -11,7 +11,9 @@
 6. Added a nether star recipe for those whom don't want to fight the wither.
 7. Added recipes for chainmail armor.
 8. Added recipe for Glowstone Dust.
+    1. 1 Redstone Dust + 1 Gun Powder + 1 Yellow Dye = 2 Glowstone Dust.
 9. Added Recipe for Slime Ball (1.9.4+)
+    1. 1 Clay Ball + 1 Lime Dye + 1 Water Bucket = 2 Slime Balls
 10. If Copper, Tin or Aluminum ingots have been registered in the OreDictionary, a recipe for Shears and Buckets will be registered for those ingots.
 11. Added a recipe for Village eggs. You will need the following:
     1. Top Row    
