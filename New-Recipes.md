@@ -9,6 +9,9 @@
     2. Stone slabs on top of each other back into 1 block.
 5. 4 Feathers and 1 string turns into 1 white wool
 6. Added a nether star recipe for those whom don't want to fight the wither.
+    1. 1 Wither Skull in each corner.
+    1. 1 Diamond Block in the middle.
+    1. 1 Quartz block on each side of the Diamond Block.
 7. Added recipes for chainmail armor.
 8. Added recipe for Glowstone Dust.
     1. 1 Redstone Dust + 1 Gun Powder + 1 Yellow Dye = 2 Glowstone Dust.
