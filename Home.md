@@ -25,9 +25,6 @@ This section covers things which aren't added as items or blocks or even command
 # [[Commands|Commands]]
 These commands are to give even non-admin players some spec of power.
 
-# [[Configuration Options|Configuration Options]]
-This section provides screen shots and explanations of the various configuration settings for this mod.
-
 # Notes
 You can use this in any mod pack.
 
