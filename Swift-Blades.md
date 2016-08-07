@@ -1,6 +1,6 @@
 ## General
 
-These are swords which have the same sweeping effect as their vanilla counter parts. The big difference is that these swords have **no attack delay**
+These are swords which have the same sweeping effect as their vanilla counter parts. The big difference is that these swords have **no attack delay**.
 
 
 ## Crafting
