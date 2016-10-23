@@ -14,17 +14,21 @@ There is an enchantment book available for those in creative mode or for server 
 Below are screen shots of how much the enchantment costs using the Fluffy Fabric.
 
 Leather Boots
+---
 ![Block Crafting](images/Step_Assist_Leather.png)
 
 Chain Mail Boots
+---
 ![Block Crafting](images/Step_Assist_Chain.png)
 
 Iron Boots
+---
 ![Block Crafting](images/Step_Assist_Iron.png)
 
 Gold Boots
+---
 ![Block Crafting](images/Step_Assist_Gold.png)
 
 Diamond Boots
-
+---
 ![Block Crafting](images/Step_Assist_Diamond.png)
