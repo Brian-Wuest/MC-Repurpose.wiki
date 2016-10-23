@@ -25,6 +25,9 @@ This section covers things which aren't added as items or blocks or even command
 # [[Commands|Commands]]
 These commands are to give even non-admin players some spec of power.
 
+# [[Enchantments]]
+This section covers the enchantments added to the game.
+
 # Notes
 You can use this in any mod pack.
 
