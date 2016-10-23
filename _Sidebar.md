@@ -23,4 +23,7 @@
 2. [[Tall Grass Additional Drops]]
 3. [[New Recipes]]
 
+## [[Enchantments]]
+1. [[Step Assist]]
+
 ## [[Commands|Commands]]
