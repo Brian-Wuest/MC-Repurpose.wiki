@@ -1,6 +1,12 @@
 ## Information
 This enchantment allows the player to step up blocks so they don't have to jump and use up their exhaustion bar. There are 3 levels for this enchantment which provide greater and greater amounts of step assist. This enchantment is restricted to the boots slot of armor.
 
+The ranks described below include the maximum height of step assist provided regardless of other mods. For example, if a mod provides a way to get 1 block of step assist then Rank 1 of the enchantment will not give you 2 blocks of step assist since the maximum provided by that rank of enchantment is 1 block. It is specifically designed to not stack.
+
+Also if the player is using the built-in "Auto-Jump" feature provided by Minecraft, the enchantments will not work since you are using a different feature which kind of does the same thing.
+
+If you turn the Step Assist off (or the server admin does), the enchantments will still be on your boots (so you don't lose them if they were previously applied) however they will have no affect on your step height.
+
 ## Ranks
 There are 3 ranks of step assist.
 
