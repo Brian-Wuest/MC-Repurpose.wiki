@@ -27,3 +27,4 @@
 1. [[Step Assist]]
 
 ## [[Commands|Commands]]
+1. [[Home Command]]
