@@ -1,9 +1,10 @@
 ## [[Home]]
 
-## [[Items]]
+## Items
 1. [[Bed Compass]]
 1. [[Swift Blades]] (1.9+)
 1. [[Enchantment Items]] (1.9.4+)
+1. [[Stone Shears]] (1.11.2+)
 
 ## [[Blocks]]
 1. [[Redstone Clock]]
