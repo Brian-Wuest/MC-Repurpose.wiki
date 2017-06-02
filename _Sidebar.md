@@ -18,7 +18,7 @@
 10. [[Mini Block of Redstone]]
 11. [[Glowstone Slab]] (1.10.2)
 
-## [[Extra Functionality|Extra Functionality]]
+## Extra Functionality|Extra Functionality
 1. [[Right-Click Crop Harvesting]]
 2. [[Tall Grass Additional Drops]]
 3. [[New Recipes]]
