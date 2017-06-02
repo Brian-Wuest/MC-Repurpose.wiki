@@ -8,25 +8,7 @@ Mod requires Forge to be installed.
 
 Official builds of this mod can be found on Curse Forge [here](http://minecraft.curseforge.com/projects/wuestutilities/files)
 
-The mod has the following blocks and items and other functionality:
-
-# [[Items|Items]]
-Items added by this mod can be found under this collection of pages.
-
-# [[Blocks|Blocks]]
-Blocks added by this mod can be found here.
-
-# [[New Recipes|New Recipes]]
-These are additional recipes for existing blocks/items.
-
-# Extra Functionality
-This section covers things which aren't added as items or blocks or even commands but fun additions to the game.
-
-# [[Commands|Commands]]
-These commands are to give even non-admin players some spec of power.
-
-# [[Enchantments]]
-This section covers the enchantments added to the game.
+Use the menu on the right to find all blocks, items and other bits and bobbles introduced by this mod.
 
 # Notes
 You can use this in any mod pack.
