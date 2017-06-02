@@ -19,7 +19,7 @@ Blocks added by this mod can be found here.
 # [[New Recipes|New Recipes]]
 These are additional recipes for existing blocks/items.
 
-# [[Extra Functionality|Extra Functionality]]
+# Extra Functionality
 This section covers things which aren't added as items or blocks or even commands but fun additions to the game.
 
 # [[Commands|Commands]]
