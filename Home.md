@@ -1,7 +1,7 @@
 Welcome to the Repurpose wiki!
 
 
-Welcome to the Repurpose wiki! This mod provides a number of different ways to enhance the vanilla experience of Minecraft and provide easier or alternative ways to obtaining materials or blocks. This is to allow you to focus on what you really want to do, BUILD!
+This mod provides a number of different ways to enhance the vanilla experience of Minecraft and provide easier or alternative ways to obtaining materials or blocks. This is to allow you to focus on what you really want to do, BUILD!
 
 Mod requires Forge to be installed.
 
