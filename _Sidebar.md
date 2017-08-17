@@ -2,9 +2,8 @@
 
 ## Items
 1. [[Bed Compass]]
-1. [[Swift Blades]] (1.9+)
-1. [[Enchantment Items]] (1.9.4+)
-1. [[Stone Shears]] (1.11.2+)
+1. [[Enchantment Items]]
+1. [[Stone Shears]]
 
 ## [[Blocks]]
 1. [[Redstone Clock]]
@@ -17,7 +16,7 @@
 8. [[Enriched Farmland]]
 9. [[Redstone Scanner]]
 10. [[Mini Block of Redstone]]
-11. [[Glowstone Slab]] (1.10.2)
+11. [[Glowstone Slab]]
 
 ## Extra Functionality
 1. [[Right-Click Crop Harvesting]]
