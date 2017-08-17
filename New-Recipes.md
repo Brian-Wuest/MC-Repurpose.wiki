@@ -7,7 +7,6 @@
 4. The following stone recipes are added for vanilla stone varieties
     1. Stone stairs on top of each other back into 3 blocks.
     2. Stone slabs on top of each other back into 1 block.
-5. 4 Feathers and 1 string turns into 1 white wool
 6. Added a nether star recipe for those whom don't want to fight the wither.
     1. 1 Wither Skull in each corner.
     1. 1 Diamond Block in the middle.
