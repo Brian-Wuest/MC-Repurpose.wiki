@@ -25,6 +25,8 @@
 3. [[New Recipes]]
 1. [[Dirt Additional Drops]]
 1. [[Stone Additional Drops]]
+1. [[Swift Combat]]
+1. [[Flat Bedrock Generation]]
 
 ## [[Enchantments]]
 1. [[Step Assist]]
