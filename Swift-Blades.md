@@ -4,18 +4,19 @@ These are swords which have the same sweeping effect as their vanilla counter pa
 
 
 ## Crafting
-###Swift Blade: Wood
+### Swift Blade: Wood
 This one can be made from any vanilla wood plank.
+
 ![WeaponCrafting](images/swift_blade_wood_crafting.png)
 
-###Swift Blade: Stone
+### Swift Blade: Stone
 ![Weapon  Crafting](images/swift_blade_stone_crafting.png)
 
-###Swift Blade: Iron
+### Swift Blade: Iron
 ![Weapon Crafting](images/swift_blade_iron_crafting.png)
 
-###Swift Blade: Gold
+### Swift Blade: Gold
 ![Weapon Crafting](images/swift_blade_gold_crafting.png)
 
-###Swift Blade: Diamond
+### Swift Blade: Diamond
 ![Weapon Crafting](images/swift_blade_diamond_crafting.png)
