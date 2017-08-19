@@ -2,8 +2,8 @@ This item behaves exactly like regular shears but uses a cheaper recipe. This it
 
 The item is created by the following recipe:
 
-2 - Flint
-1 - Cobblestone
+- 2 - Flint
+- 1 - Cobblestone
 
 ## Crafting
 ![Block Crafting](images/stone_shears.png)
