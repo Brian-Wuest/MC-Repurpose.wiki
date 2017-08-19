@@ -4,6 +4,7 @@
 1. [[Bed Compass]]
 1. [[Enchantment Items]]
 1. [[Stone Shears]]
+1. [[Swift Blades]]
 
 ## [[Blocks]]
 1. [[Redstone Clock]]
