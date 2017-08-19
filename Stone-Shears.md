@@ -5,4 +5,5 @@ The item is created by the following recipe:
 2 - Flint
 1 - Cobblestone
 
-The cobblestone will be in the middle of the crafting grid with the flint at the diagonal left and right above the cobblestone.
+## Crafting
+![Block Crafting](images/stone_shears.png)
