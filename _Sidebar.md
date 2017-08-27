@@ -5,6 +5,8 @@
 1. [[Enchantment Items]]
 1. [[Stone Shears]]
 1. [[Swift Blades]]
+1. [[Sickles]]
+1. [[Iron Lump]]
 
 ## [[Blocks]]
 1. [[Redstone Clock]]
